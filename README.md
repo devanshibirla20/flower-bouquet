@@ -48,18 +48,6 @@ Each flower is built from tens of thousands of individually placed 3D points wit
 
 ---
 
-## Deploy
-
-### Vercel (recommended)
-1. Fork or clone this repo
-2. Go to [vercel.com](https://vercel.com) → **New Project**
-3. Import this repo — click **Deploy**
-4. Done. No build step, no config needed.
-
-### Anywhere else
-Just serve `index.html` as a static file. Any static host works — GitHub Pages, Netlify, Cloudflare Pages, etc.
-
----
 
 ## How it works
 
