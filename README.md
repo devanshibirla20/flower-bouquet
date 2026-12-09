@@ -2,7 +2,7 @@
 
 An interactive 3D botanical garden rendered entirely in WebGL — no libraries, no frameworks, no dependencies. Just one HTML file.
 
-**Live Demo →** *(coming soon)*
+**Live Demo →** *(https://flowers-bouquet-gamma.vercel.app/)*
 
 ---
 
